@@ -160,3 +160,5 @@ next
     using 1 2 3 4 5 6 7 IOTT0_trace_append
     by (rule_tac x="IOTT0_trace Outs \<rho>" in bexI, auto, rule_tac x="IOTT0_trace Outs \<sigma>" in exI, auto)
 qed
+
+end

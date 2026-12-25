@@ -1903,8 +1903,6 @@ fun add_deadline_miss_trace :: "'e tttrace \<Rightarrow> 'e tttrace set" where
 definition add_deadline_miss :: "'e ttprocess \<Rightarrow> 'e ttprocess" where
   "add_deadline_miss P = \<Union>{add_deadline_miss_trace t |t. t \<in> P }"
 
-lemma
-  assumes "\<forall>x\<in>P. ttWF x"
-  shows "\<forall>x\<in>(add_deadline_miss P). ttWF x"
-  using assms unfolding add_deadline_miss_def
-proof auto
+text \<open>DeadlineAudit gives a counterexample to preservation of ttWF by add_deadline_miss.\<close>
+
+end
